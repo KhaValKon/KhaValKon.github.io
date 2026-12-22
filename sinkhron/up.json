@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
+  "versionCode": 10,
+  "versionName": "1.8.0",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "8f4d9198e77abbdaaa1222d44176d72515aadb4a42cf52b014e212755facce12",
-  "notes": "Прослушивание эфира на мастере играет захват сразу, маленькими порциями, и каждые 5 мс подстраивает задержку."
+  "sha256": "a4d39f01cb447893664064d5496cb1f0a992cef8650373a6f283be99fec9b50d",
+  "notes": "Прослушивание эфира на мастере снова играет захваченный звук целиком, без выброса кусков."
 }
