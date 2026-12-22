@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.2.0",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "08e4d2cf875f4713f2bebf7489437bcbfda311f085af31fccc0f37e472989c9a",
-  "notes": "Исправлено падение после разрешений. Включена проверка обновлений."
+  "sha256": "4d500a912e6fe14ede0afb90d86a2419eeea0887dad3713a8019ba2e64ac0471",
+  "notes": "Полупрозрачный статус поверх других окон. В режиме эфира Синхрон больше не забирает аудиофокус у ВК Музыки."
 }
