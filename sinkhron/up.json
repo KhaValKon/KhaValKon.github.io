@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.15.0",
+  "versionCode": 19,
+  "versionName": "1.16.0",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "7f767c7436c6e69ab4e9cde8a710c4981bae5723b16b83dd7cee90294824c8e1",
-  "notes": "До 16 устройств в сессии. Режим «Учитывать Bluetooth» для колонок, подключённых по Bluetooth."
+  "sha256": "4158ae14b49a2c0c5f9b4b589f896ca64bbbe92d24571bdc9a09e44189dd1666",
+  "notes": "Автоматическое измерение задержки Bluetooth микрофоном. Системная оценка задержки выхода как подсказка."
 }
