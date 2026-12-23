@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.10.0",
+  "versionCode": 13,
+  "versionName": "1.11.0",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "cdaf5b856fdf315d53dc22539eec7ecee6bfdfb670e1632e4732ffa371dc37d1",
-  "notes": "Монитор играет обычным музыкальным выходом. Появился ползунок «Громкость Синхрона» от 0% до 200%."
+  "sha256": "d9b8029527d1b4fb1bb2eeff7186df3c87e6902062a773d63043818ee8a29543",
+  "notes": "Появился блок «Качество звука Синхрона»: полное, 48 кГц стерео, 24 кГц стерео, 16 кГц моно."
 }
