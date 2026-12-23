@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.14.0",
+  "versionCode": 17,
+  "versionName": "1.14.1",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "941eab22c03c5b70d9a7fce494c75e36c7111ceabe3f98fa342af7963c80d253",
-  "notes": "На свёрнутой панели поверх окон есть ползунок «Громкость Синхрона», без перехода в настройки."
+  "sha256": "4a3936027fb4995dbeb1c99d70e004ba846366e74c96fe5454d7386cb1d272d2",
+  "notes": "Исправлена тишина 1.14.0: PCM 32 бит с плавающей точкой снова читается и воспроизводится."
 }
