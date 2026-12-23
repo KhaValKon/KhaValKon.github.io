@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.14.1",
+  "versionCode": 18,
+  "versionName": "1.15.0",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "4a3936027fb4995dbeb1c99d70e004ba846366e74c96fe5454d7386cb1d272d2",
-  "notes": "Исправлена тишина 1.14.0: PCM 32 бит с плавающей точкой снова читается и воспроизводится."
+  "sha256": "7f767c7436c6e69ab4e9cde8a710c4981bae5723b16b83dd7cee90294824c8e1",
+  "notes": "До 16 устройств в сессии. Режим «Учитывать Bluetooth» для колонок, подключённых по Bluetooth."
 }
