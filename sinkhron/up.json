@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.17.5",
+  "versionCode": 28,
+  "versionName": "1.16.2",
   "apkUrl": "https://khavalkon.github.io/sinkhron/sinkhron.apk",
-  "sha256": "f5a770936e05717126923f83d70a87804e63bffd9c5001fe7a4a918901cc49c9",
-  "notes": "Исправлены двойное воспроизведение (динамик телефона + Bluetooth) и хрипы на Bluetooth: при подключённом Bluetooth A2DP выход Синхрона больше не использует USAGE_ALARM (который дублируется системой на динамик телефона и Bluetooth через DuplicatingThread), а выбирает чистый Bluetooth-поток (USAGE_ASSISTANCE_ACCESSIBILITY / USAGE_NOTIFICATION), отключает LOW_LATENCY, увеличивает буфер до 200 мс и не включает LoudnessEnhancer при громкости <=100%. При замере «Измерить микрофоном» монитор Синхрона всегда приглушается, чтобы играло только Bluetooth-устройство."
+  "sha256": "e41fa462d51b9f2e751b21d1aebe2b25fdc6460ea6261ed0c4b14d239197ebfd",
+  "notes": "Откат к версии 1.16.2."
 }
